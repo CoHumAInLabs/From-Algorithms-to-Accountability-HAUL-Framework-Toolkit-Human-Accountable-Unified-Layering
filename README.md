@@ -1,368 +1,334 @@
-# HAUL Framework Toolkit
+# HAUL Framework Exploration Toolkit
 
 **H**uman-**A**ccountable **U**nified **L**ayering
 
-> Pulling AI Systems Toward Accountability
-
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)](https://streamlit.io)
-
 An interactive Streamlit application for exploring and implementing the **HAUL** framework for responsible AI governance with human-in-the-loop systems.
 
-_Formerly: Algorithms to Accountability (A2A)_
+> **The HAUL Concept:** The acronym suggests "pulling" or "hauling" AI systems toward accountability through structured human oversight and unified governance layers.
 
----
+_Formerly known as: Algorithms to Accountability (A2A)_
 
-## 🚀 Quick Start
+## Overview
 
-### Run in 3 Steps
+The HAUL Framework Toolkit provides practitioners and researchers with interactive tools to:
 
-```bash
-# 1. Clone the repository
-git clone https://github.com/CoHumAInLabs/From-Algorithms-to-Accountability-HAUL-Framework-Toolkit-Human-Accountable-Unified-Layering.git
-cd From-Algorithms-to-Accountability-HAUL-Framework-Toolkit-Human-Accountable-Unified-Layering
+- 🔍 **Explore** the four core principles of the A2A framework
+- 🎯 **Calculate** decision boundaries for human-in-the-loop systems
+- ✅ **Assess** risk levels for AI systems requiring governance
+- 📝 **Generate** customized use case implementation templates
+- 📈 **Visualize** governance metrics and monitoring dashboards
+- 🗺️ **Build** implementation roadmaps tailored to your organization
+- ⚖️ **Check** regulatory compliance across jurisdictions
+- 📚 **Access** research resources and code examples
 
-# 2. Navigate to toolkit
-cd toolkit
+## Features
 
-# 3. Run launcher
-./run_toolkit.sh  # Mac/Linux
-# OR
-run_toolkit.bat   # Windows
-```
+### 1. Framework Explorer
+Deep dive into the four core principles of A2A:
+- **Principle 1:** Separation of Speed and Authority
+- **Principle 2:** Temporal Layering of Agency
+- **Principle 3:** Contextual Explainability
+- **Principle 4:** Behavioral Regulation
 
-**Access:** Open browser at `http://localhost:8501`
+Includes comparisons with other governance frameworks, research findings, and practical implementation guidance.
 
----
+### 2. Decision Boundary Calculator
+Interactive tool to define decision thresholds for:
+- Auto-approve zones (high confidence)
+- Human review zones (medium confidence)
+- Auto-reject zones (low confidence, if permitted)
 
-## 🏗️ What is HAUL?
+Visualizes decision zones and simulates case distribution across boundaries.
 
-The **HAUL Framework** represents the concept of **"hauling" or "pulling"** AI systems toward accountability through:
+### 3. Risk Assessment Questionnaire
+12-question assessment that evaluates:
+- System characteristics (decision impact, reversibility)
+- Operational context (decision frequency, expert availability)
+- Regulatory environment
 
-- **H**uman oversight at every decision layer
-- **A**ccountable structures with clear authority boundaries
-- **U**nified governance across temporal layers
-- **L**ayering of decision-making (Real-time → Diagnostic → Planning)
+Provides risk score (0-100) and specific recommendations for A2A implementation.
 
-### The Four Principles
+### 4. Use Case Generator
+Generates customized implementation templates for specific domains:
+- Healthcare (ICU monitoring, diagnostics, medication)
+- Banking & Finance (credit underwriting, fraud detection)
+- Retail & E-commerce (dynamic pricing, recommendations)
+- Insurance, HR, Legal, Manufacturing, Transportation
 
-1. **Separation of Speed and Authority** - AI optimizes speed, humans retain authority
-2. **Temporal Layering of Agency** - Three operational layers with time-bound responsibilities
-3. **Contextual Explainability** - Domain-specific explanations aligned with user mental models
-4. **Behavioral Regulation** - Monitor leading indicators (drift, near-misses) not just errors
+Each template includes:
+- Principle-by-principle implementation guidance
+- Code examples
+- Regulatory considerations
+- 12-week implementation roadmap
 
----
+### 5. Metrics Dashboard
+Template governance metrics dashboard with:
+- Model performance tracking (confidence, accuracy, precision)
+- Human oversight metrics (review volume, override rates)
+- Behavioral monitoring (data drift, near-miss events)
+- Compliance tracking (audit trails, explainability)
 
-## 🎯 Features
+Exportable dashboard configurations for integration with your monitoring systems.
 
-### 9 Interactive Tools
+### 6. Implementation Roadmap Builder
+Customizable 8-16 week implementation plan based on:
+- Organization size (small, medium, large)
+- AI maturity level (getting started, some systems, mature practice)
+- Implementation urgency (standard, accelerated, extended)
+- Team size and composition
 
-1. **🏠 Home Dashboard** - Framework overview and navigation
-2. **📊 Framework Explorer** - Deep dive into 4 principles with research evidence
-3. **🎯 Decision Boundary Calculator** - Configure AI vs. human decision thresholds
-4. **✅ Risk Assessment** - 12-question evaluation with risk scoring
-5. **📝 Use Case Generator** - Domain-specific implementation templates
-6. **📈 Metrics Dashboard** - Governance monitoring configuration
-7. **🗺️ Implementation Roadmap** - 12-week deployment planner
-8. **⚖️ Regulatory Compliance** - Multi-jurisdiction compliance checker
-9. **📚 Resources Hub** - Research papers, code examples, community
+Includes Gantt chart visualization and phase-by-phase task breakdowns.
 
-### Key Capabilities
+### 7. Regulatory Compliance Checker
+Compliance assessment across:
+- **Jurisdictions:** US, EU, UK, Canada, Australia
+- **Domains:** Healthcare, Banking, Retail, Insurance, HR, Legal
+- **Regulations:** HIPAA, GDPR, ECOA/FCRA, FDA, AI Act, and more
 
-- ✅ **Interactive visualizations** - 20+ Plotly charts
-- ✅ **Export functionality** - JSON configs, Markdown reports
-- ✅ **Multi-domain support** - Healthcare, Banking, Retail, Insurance, HR, Legal, +3 more
-- ✅ **Regulatory coverage** - HIPAA, GDPR, ECOA, FCRA, FDA, AI Act, +15 regulations
-- ✅ **Complete documentation** - 5 guides, ~3,500 lines
-- ✅ **Production-ready** - Deployment checklists, Docker support
+Interactive checklist with compliance scoring and gap analysis.
 
----
+### 8. Resources Hub
+Access to:
+- Research papers and citations (32+ references)
+- Regulatory guidance (US, EU, UK, international)
+- Code examples (Python implementations)
+- Community information and contribution guidelines
 
-## 📦 What You Get
-
-### Time Savings
-- **Manual planning:** 40-80 hours
-- **With toolkit:** 60-90 minutes
-- **Efficiency:** 30-50x improvement
-
-### Outputs Generated
-- Risk assessment report (JSON)
-- Decision boundary configuration (JSON)
-- Use case implementation template (Markdown)
-- 12-week deployment roadmap (Markdown)
-- Monitoring dashboard config (JSON)
-- Compliance verification report (Markdown)
-
----
-
-## 🛠️ Installation
+## Installation
 
 ### Prerequisites
 - Python 3.8 or higher
 - pip package manager
-- Modern web browser
 
-### Method 1: Quick Launch (Recommended)
+### Setup
 
-**Mac/Linux:**
+1. Clone the repository:
 ```bash
-cd toolkit
-./run_toolkit.sh
+git clone https://github.com/himanshujoshi/A2AHILT.git
+cd A2AHILT/toolkit
 ```
 
-**Windows:**
-```cmd
-cd toolkit
-run_toolkit.bat
-```
-
-### Method 2: Manual Setup
-
+2. Install dependencies:
 ```bash
-cd toolkit
 pip install -r requirements.txt
+```
+
+## Usage
+
+### Running the Toolkit
+
+Start the Streamlit application:
+
+```bash
 streamlit run app.py
 ```
 
-### Method 3: Docker
+The toolkit will open in your default web browser at `http://localhost:8501`.
 
-```dockerfile
-# Coming soon
-docker build -t haul-toolkit .
-docker run -p 8501:8501 haul-toolkit
+### Navigation
+
+Use the sidebar to navigate between different tools:
+- Click on any tool name to switch views
+- Progress is maintained within your session
+- Export features available on most tools (JSON, Markdown)
+
+### Typical Workflow
+
+**For Practitioners:**
+1. Start with **Risk Assessment** to determine if A2A is needed
+2. Use **Decision Boundary Calculator** to define system thresholds
+3. Generate a **Use Case Template** for your domain
+4. Build an **Implementation Roadmap** for deployment
+5. Configure **Metrics Dashboard** for ongoing monitoring
+6. Check **Regulatory Compliance** for your jurisdiction
+
+**For Researchers:**
+1. Explore the **Framework** to understand core principles
+2. Review **Resources** for research foundations
+3. Use tools to generate templates for empirical studies
+4. Contribute findings back to the community
+
+## Export Capabilities
+
+Most tools support exporting configurations and reports:
+
+- **JSON:** Decision boundaries, risk assessments, dashboard configs
+- **Markdown:** Use case templates, roadmaps, compliance reports
+
+These exports can be integrated into:
+- Documentation systems
+- Project management tools
+- Monitoring dashboards
+- Regulatory submissions
+
+## Example Use Cases
+
+### Healthcare: ICU Sepsis Monitoring
+```python
+# Risk Assessment: CRITICAL (85/100)
+# Decision Boundaries: No auto-rejection, human review for all alerts
+# Temporal Layers: Real-time monitoring → Diagnostic assessment → Planning (not applicable)
+# Compliance: HIPAA, FDA PCCP
 ```
-
----
-
-## 📖 Documentation
-
-### Quick Start
-- **[START_HERE.md](START_HERE.md)** - Begin here! Quick orientation
-- **[GETTING_STARTED.md](GETTING_STARTED.md)** - 5-minute guide
-- **[toolkit/QUICKSTART.md](toolkit/QUICKSTART.md)** - Detailed quick start
-
-### Complete Reference
-- **[toolkit/README.md](toolkit/README.md)** - Full toolkit documentation
-- **[TOOLKIT_OVERVIEW.md](TOOLKIT_OVERVIEW.md)** - Complete project overview
-- **[TOOLKIT_SUMMARY.md](TOOLKIT_SUMMARY.md)** - Project statistics
-
-### Branding & Deployment
-- **[BRANDING.md](BRANDING.md)** - Complete branding guide (2,000+ lines)
-- **[toolkit/DEPLOYMENT_CHECKLIST.md](toolkit/DEPLOYMENT_CHECKLIST.md)** - Production deployment
-
-### Rebrand Information
-- **[REBRANDING_SUMMARY.md](REBRANDING_SUMMARY.md)** - A2A → HAUL changes
-- **[HAUL_REBRAND_COMPLETE.md](HAUL_REBRAND_COMPLETE.md)** - Quick summary
-
----
-
-## 🎓 Use Cases
-
-### Healthcare: ICU Sepsis Detection
-**Risk:** CRITICAL (85/100)
-**Approach:** Human review all alerts, no auto-execution
-**Compliance:** HIPAA, FDA PCCP
-**Timeline:** 12 weeks
 
 ### Banking: Credit Underwriting
-**Risk:** HIGH (68/100)
-**Approach:** Auto-approve >90%, human review 40-90%
-**Compliance:** ECOA, FCRA
-**Timeline:** 12 weeks
+```python
+# Risk Assessment: HIGH (68/100)
+# Decision Boundaries: Auto-approve >0.90, Human review 0.40-0.90, No auto-reject
+# Temporal Layers: Real-time screening → Diagnostic risk scoring → Planning (portfolio analysis)
+# Compliance: ECOA, FCRA, Fair Lending
+```
 
 ### Retail: Dynamic Pricing
-**Risk:** MEDIUM (42/100)
-**Approach:** Auto-approve >85%, human review 50-85%
-**Compliance:** State pricing laws (24 states)
-**Timeline:** 10 weeks
-
----
-
-## 🔬 Research Foundation
-
-### Primary Paper
-```
-Joshi, H., & Goudhaman, S. (2026). Human-Accountable Unified Layering (HAUL):
-A Framework for Responsible AI Governance. AAAI 2026 Workshop on AI Governance.
+```python
+# Risk Assessment: MEDIUM (42/100)
+# Decision Boundaries: Auto-approve >0.85, Human review 0.50-0.85, Auto-reject <0.30
+# Temporal Layers: Real-time price calculation → Diagnostic margin analysis → Planning (strategy optimization)
+# Compliance: State pricing laws (24 states), consumer protection
 ```
 
-### Evidence Base
-- **32+ peer-reviewed papers** cited and organized
-- **Industry research:** ECB banking survey, FDA device guidance
-- **Meta-analysis:** Human-AI collaboration effectiveness (Hedges' g = -0.23)
-- **Regulatory landscape:** 50+ algorithmic pricing bills tracked across 24 US states
+## Technical Architecture
 
-### Key Findings
-- Human-AI combinations perform worse than best-of-either for decision tasks
+The toolkit is built with:
+
+- **Streamlit:** Interactive web application framework
+- **Pandas:** Data manipulation and analysis
+- **Plotly:** Interactive visualizations
+- **NumPy:** Numerical computations
+
+Key design principles:
+- Session state management for navigation
+- Modular function architecture (9 main views)
+- Synthetic data generation for demonstrations
+- Export-ready configurations
+
+## Contributing
+
+We welcome contributions to the HAUL Framework Toolkit:
+
+### How to Contribute
+
+1. **Use Case Examples:** Share your implementation story
+2. **Code Improvements:** Enhance toolkit functionality
+3. **Domain Templates:** Add new domain-specific templates
+4. **Regulatory Mappings:** Update compliance checkers
+5. **Bug Reports:** Submit issues on GitHub
+
+### Contribution Guidelines
+
+- Fork the repository
+- Create a feature branch (`git checkout -b feature/new-domain`)
+- Commit changes with clear messages
+- Submit pull request with description
+
+## Research Foundation
+
+The A2A framework is based on research presented at AAAI 2026 Workshop on AI Governance:
+
+**Authors:**
+- Dr. Himanshu Joshi (COHUMAIN Labs, UT Austin)
+- Dr. Smrite Goudhaman (Independent Researcher)
+
+**Key Findings:**
+- Human-AI combinations perform worse than best-of-either (Hedges' g = -0.23)
 - Organizations with escalation protocols resolve incidents 40% faster
-- Zero banks permit self-learning model updates post-deployment (ECB 2025)
-- Algorithmic pricing regulation increased 500% in 2025
+- Zero banks permit self-learning post-deployment (ECB 2025)
+- Algorithmic pricing bills grew from 10 to 51 across 24 US states (2025)
 
----
+**Citation:**
+```
+Joshi, H., & Goudhaman, S. (2026). From Human-Accountable Unified Layering:
+A Human-in-the-Loop Governance Framework for AI Decision Systems.
+AAAI 2026 Workshop on AI Governance.
+```
 
-## 🤝 Contributing
+## License
 
-We welcome contributions! Here's how you can help:
-
-### Ways to Contribute
-1. **Use Case Examples** - Share your implementation story
-2. **Code Improvements** - Enhance toolkit functionality
-3. **Domain Templates** - Add new industry-specific templates
-4. **Regulatory Mappings** - Update compliance checkers for new jurisdictions
-5. **Bug Reports** - Submit issues on GitHub
-6. **Documentation** - Improve guides and examples
-7. **Translations** - Help make HAUL globally accessible
-
-### Contribution Process
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/new-domain`)
-3. Commit your changes (`git commit -m 'Add new feature'`)
-4. Push to the branch (`git push origin feature/new-domain`)
-5. Open a Pull Request
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
-
----
-
-## 📊 Project Statistics
-
-- **Main Application:** 2,953 lines of Python
-- **Total Size:** 152 KB
-- **Tools:** 9 interactive tools
-- **Visualizations:** 20+ Plotly charts
-- **Documentation:** ~3,500 lines across 5 files
-- **Domain Templates:** 9 (Healthcare, Banking, Retail, Insurance, HR, Legal, Manufacturing, Transportation, Custom)
-- **Regulations Covered:** 20+ (US, EU, UK, Canada, Australia)
-
----
-
-## 🗺️ Roadmap
-
-### Version 1.0 (Current)
-- ✅ 9 interactive tools
-- ✅ Multi-domain templates
-- ✅ Regulatory compliance checker
-- ✅ Export capabilities
-- ✅ Complete documentation
-
-### Version 1.1 (Q2 2026)
-- [ ] Live data integration
-- [ ] Additional domain templates (10+ total)
-- [ ] API endpoints
-- [ ] Jupyter notebook examples
-- [ ] Multi-language support
-
-### Version 2.0 (Q4 2026)
-- [ ] Team collaboration features
-- [ ] Real-time monitoring dashboard
-- [ ] Advanced scenario simulation
-- [ ] Certification modules
-- [ ] Mobile responsive design
-
----
-
-## 📄 License
-
-This project is licensed under **CC BY 4.0** (Creative Commons Attribution 4.0 International).
+This toolkit is released under CC BY 4.0 (Creative Commons Attribution 4.0 International).
 
 You are free to:
-- ✅ **Share** - Copy and redistribute the material
-- ✅ **Adapt** - Remix, transform, and build upon the material
-- ✅ **Commercial use** - Use for commercial purposes
+- Share: copy and redistribute the material
+- Adapt: remix, transform, and build upon the material
 
-Under these terms:
-- 📝 **Attribution** - Give appropriate credit to the authors
+Under the following terms:
+- Attribution: You must give appropriate credit and indicate if changes were made
 
-See [LICENSE](LICENSE) for details.
+## Support
 
----
+### Contact
 
-## 👥 Authors
+- **Dr. Himanshu Joshi:** hj@himanshujoshi.ai
+- **Dr. Smrite Goudhaman:** smritegoudhaman@gmail.com
 
-**Dr. Himanshu Joshi**
-COHUMAIN Labs, UT Austin
-📧 hj@himanshujoshi.ai
+### Feedback
 
-**Dr. Smrite Goudhaman**
-Independent Researcher
-📧 smritegoudhaman@gmail.com
+We welcome feedback on:
+- Framework improvements
+- Toolkit feature requests
+- Bug reports
+- Use case contributions
+- Research collaboration
 
----
+Submit issues on GitHub or contact the authors directly.
 
-## 📞 Contact & Support
+## Roadmap
 
-### Get Help
-- **Documentation:** See [toolkit/README.md](toolkit/README.md)
-- **Issues:** [GitHub Issues](https://github.com/CoHumAInLabs/From-Algorithms-to-Accountability-HAUL-Framework-Toolkit-Human-Accountable-Unified-Layering/issues)
-- **Email:** hj@himanshujoshi.ai
+**Version 1.0** (Current)
+- Nine interactive tools
+- Three domain templates (Healthcare, Banking, Retail)
+- Multi-jurisdiction compliance checker
+- Export capabilities (JSON, Markdown)
 
-### Community
-- **Discussions:** [GitHub Discussions](https://github.com/CoHumAInLabs/From-Algorithms-to-Accountability-HAUL-Framework-Toolkit-Human-Accountable-Unified-Layering/discussions)
-- **Twitter:** [@CoHumAInLabs](https://twitter.com/CoHumAInLabs) (coming soon)
-- **Newsletter:** Subscribe at haul-framework.org (coming soon)
+**Version 1.1** (Planned)
+- Additional domain templates (Insurance, HR, Legal)
+- Integration with monitoring platforms (Grafana, DataDog)
+- API endpoints for programmatic access
+- Example Jupyter notebooks
 
----
+**Version 2.0** (Future)
+- Real-time data integration
+- Advanced scenario simulation
+- Collaborative features (team workspaces)
+- Certification preparation modules
 
-## 🌟 Star History
+## Acknowledgments
 
-If you find this toolkit useful, please star the repository! ⭐
-
-It helps others discover the HAUL framework and supports our work.
-
----
-
-## 🙏 Acknowledgments
-
-This toolkit was developed to make the HAUL framework accessible to practitioners and researchers implementing responsible AI governance systems.
+This toolkit was developed to make the A2A framework accessible to practitioners and researchers implementing responsible AI governance systems.
 
 Special thanks to:
 - AAAI Workshop on AI Governance
 - COHUMAIN Labs at UT Austin
 - Early adopters and beta testers
-- Open source community (Streamlit, Plotly, Pandas, NumPy)
+- Open source community (Streamlit, Plotly, Pandas)
+
+## Frequently Asked Questions
+
+### Q: Is this toolkit free to use?
+**A:** Yes, the toolkit is open source under CC BY 4.0 license.
+
+### Q: Can I use this for commercial projects?
+**A:** Yes, with attribution to the A2A framework authors.
+
+### Q: Does this replace legal compliance advice?
+**A:** No, this toolkit is for informational purposes. Consult legal counsel for regulatory compliance.
+
+### Q: How do I deploy this internally?
+**A:** The toolkit can be deployed on internal servers. See Streamlit deployment documentation.
+
+### Q: Can I customize the templates?
+**A:** Yes, all templates are exportable and customizable.
+
+### Q: How do I report bugs?
+**A:** Submit issues on GitHub or email the authors.
+
+### Q: Is there a hosted version?
+**A:** A hosted demo may be available in the future. Currently, run locally or deploy yourself.
+
+### Q: How do I cite the toolkit?
+**A:** Cite the underlying A2A framework paper (see Research Foundation section above).
 
 ---
 
-## 📚 Citation
+**Built with ❤️ for responsible AI governance**
 
-If you use the HAUL framework in your work, please cite:
-
-```bibtex
-@inproceedings{joshi2026haul,
-  title={Human-Accountable Unified Layering (HAUL): A Framework for Responsible AI Governance},
-  author={Joshi, Himanshu and Goudhaman, Smrite},
-  booktitle={AAAI 2026 Workshop on AI Governance},
-  year={2026}
-}
-```
-
----
-
-## 🔗 Related Projects
-
-- **Framework Documentation:** See [framework/](framework/) folder for original research
-- **Implementation Guide:** [framework/implementation_guide.md](framework/implementation_guide.md)
-- **Use Case Examples:** Coming soon
-
----
-
-## ⚡ Quick Links
-
-- **[Get Started](START_HERE.md)** - Begin here
-- **[5-Minute Guide](GETTING_STARTED.md)** - Quick start
-- **[Full Documentation](toolkit/README.md)** - Complete reference
-- **[Branding Guide](BRANDING.md)** - Visual identity
-- **[Deploy to Production](toolkit/DEPLOYMENT_CHECKLIST.md)** - Production guide
-
----
-
-**HAUL Framework: Pulling AI Systems Toward Accountability** 🏗️
-
-_Built for practitioners • Grounded in research • Designed for compliance_
-
----
-
-**Latest Version:** 1.0
-**Last Updated:** January 2026
-**Status:** ✅ Production Ready
+*Last updated: 2026-01-21*
